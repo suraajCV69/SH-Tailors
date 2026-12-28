@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9e1d3">
+  <meta name="description" content="Explore premium suiting and shirting fabrics at SH Tailors. Choose your fabric, style and size, then visit our shop for a perfect fit.">
+  <title>SH Tailors | Crafted for Your Fit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">MADE TO MEASURE · MADE FOR YOU</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SH Tailors home">
+      <span class="brand-mark">SH</span>
+      <span class="brand-name">SH <b>TAILORS</b><small>THE AFFORDABLE PREMIUM</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#collection">Collections</a>
+      <a href="#process">How it works</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <a class="header-cta" href="#collection">Explore fabrics <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL STYLE. PERSONAL FIT.</p>
+        <h1>Well dressed.<br><em>Well tailored.</em></h1>
+        <p class="hero-text">Discover fabrics that feel like you. Choose your favourite suiting or shirting, select your style, and let us take care of the fit.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection">Explore collection <span>→</span></a>
+          <a class="text-link" href="#process">How it works <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> YOUR FABRIC. YOUR STYLE. YOUR FIT.</div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/home-banner.jpg" alt="Elegant tailored menswear">
+        <div class="image-caption"><span>THE DETAILS MATTER</span><b>Crafted with intention.</b></div>
+        <div class="hero-stamp">SH<br><small>EST.</small></div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <span>THOUGHTFUL FABRICS</span><i>✳</i><span>PERSONAL STYLE</span><i>✳</i><span>MADE TO MEASURE</span><i>✳</i><span>TIMELESS CRAFT</span>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Find your <em>fabric.</em></h2></div>
+        <p>Explore our fabric selections. Pick a fabric to see its details, choose your preferences and get an estimated price.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <div class="filter-tabs" role="group" aria-label="Filter fabrics">
+          <button class="filter active" data-filter="all">All fabrics</button>
+          <button class="filter" data-filter="suiting">Suiting</button>
+          <button class="filter" data-filter="shirting">Shirting</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search fabrics or codes..." aria-label="Search fabrics"></label>
+      </div>
+      <div class="fabric-grid" id="fabricGrid" aria-live="polite"></div>
+      <p class="catalog-note">Fabric images and prices shown here are sample content for the first version. Actual shade and availability may vary.</p>
+    </section>
+
+    <section class="craft-section" id="process">
+      <div class="craft-image">
+        <img src="images/image 1.jpg" alt="Tailoring and garment craftsmanship">
+      </div>
+      <div class="craft-copy">
+        <p class="eyebrow">THE SH TAILORS EXPERIENCE</p>
+        <h2>Your choice.<br><em>Our craftsmanship.</em></h2>
+        <p>Choosing online is just the beginning. Bring your selection to our shop, where we can confirm the fabric, discuss the details and take your measurements for a more personal fit.</p>
+        <div class="process-list">
+          <div><span>01</span><p><b>Choose your fabric</b><small>Browse suiting and shirting samples.</small></p></div>
+          <div><span>02</span><p><b>Personalise your style</b><small>Select size and available design options.</small></p></div>
+          <div><span>03</span><p><b>Visit the shop</b><small>Confirm your selection and get measured.</small></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div>
+        <p class="eyebrow">LET'S MAKE IT PERSONAL</p>
+        <h2>Better fit begins<br><em>with a conversation.</em></h2>
+        <p>Have a fabric in mind? Save your selection and contact us before visiting the shop.</p>
+      </div>
+      <a class="button button-light" href="#collection">Choose your fabric <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">SH</span><span class="brand-name">SH <b>TAILORS</b><small>THE ART OF FIT</small></span></a>
+    <p>Thoughtful fabrics. Personal style. A better fit.</p>
+    <div class="footer-socials" id="footerSocials">
+      <a id="instagramLink" href="#" target="_blank" rel="noopener" hidden>Instagram ↗</a>
+      <a id="facebookLink" href="#" target="_blank" rel="noopener" hidden>Facebook ↗</a>
+      <a id="youtubeLink" href="#" target="_blank" rel="noopener" hidden>YouTube ↗</a>
+      <a id="mapsLink" href="#" target="_blank" rel="noopener" hidden>Find us ↗</a>
+      <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">WhatsApp ↗</a>
+      <a href="admin.html" class="admin-entry">Admin</a>
+    </div>
+    <span>© <span id="year"></span> SH Tailors. All rights reserved.</span>
+  </footer>
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-image modal-image-pair">
+        <figure><img id="modalImage" src="" alt="Fabric sample"><figcaption>FABRIC</figcaption></figure>
+        <figure><img id="modalGarmentImage" src="" alt="Finished garment example"><figcaption>FINISHED LOOK</figcaption></figure>
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow" id="modalCategory">FABRIC DETAILS</p>
+        <h2 id="modalTitle">Fabric name</h2>
+        <p class="fabric-code" id="modalCode"></p>
+        <p class="modal-description" id="modalDescription"></p>
+        <div class="price-line"><span>Fabric price</span><b id="fabricPrice"></b></div>
+        <label class="field-label" for="styleSelect">Style</label>
+        <select id="styleSelect"></select>
+        <label class="field-label" for="sizeSelect">Standard size</label>
+        <select id="sizeSelect">
+          <option value="S">Small (S)</option><option value="M" selected>Medium (M)</option>
+          <option value="L">Large (L)</option><option value="XL">Extra Large (XL)</option>
+          <option value="XXL">XXL</option>
+        </select>
+        <div class="measurement-choice">
+          <label><input type="radio" name="measurement" value="standard" checked> Standard size</label>
+          <label><input type="radio" name="measurement" value="shop"> Get measured at shop</label>
+        </div>
+        <div class="price-breakdown">
+          <div><span>Fabric</span><b id="fabricCost">₹0</b></div>
+          <div><span>Stitching</span><b id="stitchCost">₹0</b></div>
+          <div class="total"><span>Estimated total</span><b id="totalCost">₹0</b></div>
+          <small id="priceDisclaimer">Final price will be confirmed at the shop.</small>
+        </div>
+        <button class="button button-dark full-button" id="addSelection">Add to my selection <span>→</span></button>
+      </div>
+    </section>
+  </div>
+
+  <aside class="selection-drawer" id="selectionDrawer" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SHORTLIST</p><h2>My selection</h2></div><button id="drawerClose" aria-label="Close selection">×</button></div>
+    <div id="selectionItems" class="selection-items"><p class="empty-selection">Your selected fabrics will appear here.</p></div>
+    <div class="drawer-bottom">
+      <div class="drawer-total"><span>Estimated total</span><b id="drawerTotal">₹0</b></div>
+      <p class="drawer-disclaimer">This is an estimate. Final fabric availability, measurements and price will be confirmed at SH Tailors.</p>
+      <button class="button button-dark full-button" id="whatsappButton">Send selection on WhatsApp ↗</button>
+      <button class="clear-button" id="clearSelection">Clear selection</button>
+    </div>
+  </aside>
+  <button class="selection-fab" id="openDrawer">My selection <span id="selectionCount">0</span></button>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="site-config.js"></script>
+  <script src="fabrics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

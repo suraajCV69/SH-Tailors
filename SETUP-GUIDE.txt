@@ -1,0 +1,59 @@
+SH TAILORS V2 — WEBSITE + PRIVATE ADMIN CATALOGUE
+================================================
+
+WHAT IS INCLUDED
+- Public catalogue with TWO pictures per item: actual fabric + finished clothing example.
+- Admin login at /admin.html.
+- Add, edit, hide and delete clothing options.
+- Upload/replace both photos and change name, code, category, prices, description and styles.
+- WhatsApp and social links configured in one file.
+- Public website can be hosted on GitHub Pages for free. Supabase free tier provides the database, login and photo storage (subject to its current limits).
+
+IMPORTANT SECURITY
+- Never put a Supabase service_role/secret key in this website. Use only the anon/publishable key.
+- Run supabase-schema.sql exactly as provided; it enables Row Level Security.
+- In Supabase Authentication settings, turn OFF public sign-ups. Create only your own admin user from Authentication -> Users -> Add user.
+- The SQL policies allow signed-in users to manage records. With public sign-ups disabled and only your own admin account created, this is restricted to you. Do not create accounts for customers.
+
+PART A — CREATE SUPABASE BACKEND
+1. Visit https://supabase.com and create a free project. Save the database password somewhere private.
+2. In the project, open SQL Editor -> New query. Open this folder's supabase-schema.sql, copy all its contents, paste into SQL Editor and press Run.
+3. Open Project Settings -> API (or API Keys). Copy the Project URL and the anon/public key (sometimes labelled publishable key). NEVER copy the service_role/secret key.
+4. Open site-config.js. Replace YOUR_SUPABASE_PROJECT_URL and YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY with those two values. Keep the quote marks.
+5. In Supabase Authentication -> Providers / Sign In settings, disable Allow new users to sign up (wording may vary).
+6. Open Authentication -> Users -> Add user. Create your own admin email and password. Verify/confirm the user if prompted. This is the login for admin.html.
+
+PART B — SET WHATSAPP AND SOCIAL LINKS
+1. Open site-config.js.
+2. Set whatsappNumber to country code + mobile number, digits only. India example format: 91 followed by the 10-digit number. Do not include +, spaces or hyphens.
+3. Add full profile URLs for instagram, facebook, youtube and googleMaps. Leave a value empty to hide that link. Example: https://www.instagram.com/yourhandle/
+4. Save. The same WhatsApp number is used by the selection enquiry button.
+
+PART C — USE THE ADMIN PANEL
+1. Preview the site locally using VS Code Live Server, or publish it first.
+2. Open admin.html (online it will be https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/admin.html).
+3. Sign in with the admin user you created in Supabase.
+4. Add a product code (e.g. S004 or H004), name, category, fabric price per metre and stitching charge.
+5. Upload BOTH images: (a) a clear close-up of the actual cloth, and (b) a photograph of the finished garment/design.
+6. Add comma-separated styles, description and choose whether the item is visible. Press Save product.
+7. Use Edit to change a product. Upload a new photo only when you want to replace that photo; otherwise the existing photo stays. Use Delete to permanently remove a catalogue entry.
+
+PART D — PUBLISH FREE WITH GITHUB PAGES
+1. Create/sign in to https://github.com. Create a new PUBLIC repository, e.g. sh-tailors.
+2. Upload all files and folders from this project into the repository root (index.html must be at the root). Do not upload the ZIP file alone.
+3. In the repository open Settings -> Pages. Under Build and deployment choose Deploy from a branch, branch main, folder /(root), then Save.
+4. Wait for GitHub Pages to publish. The website URL will be shown in Settings -> Pages. Your admin page is the same URL followed by /admin.html.
+5. After updating site-config.js or website files, upload/commit the changed files to GitHub. Catalogue edits made in admin.html save directly to Supabase and do not require a GitHub upload.
+
+BEFORE LAUNCH
+- Replace demo products/photos/prices with actual shop inventory and prices. The initial six sample products remain in fabrics.js as fallback/demo data; once Supabase has catalogue rows, the live database list is used. Add your real items from admin.html.
+- Replace the hero and craftsmanship photos in index.html if desired.
+- Test the WhatsApp button on a phone.
+- Test admin login and public catalogue in a private/incognito browser window.
+- GitHub Pages is public hosting: anyone can view the public site. Only the admin login should manage products.
+
+TROUBLESHOOTING
+- If admin says setup required, check the Supabase URL and anon/publishable key in site-config.js.
+- If login fails, check that the user exists in Supabase Authentication -> Users and that email/password are correct.
+- If image upload is denied, rerun supabase-schema.sql and check that the Storage bucket named catalogue exists.
+- If products do not appear, check the SQL policies, browser console and that products are marked active.
